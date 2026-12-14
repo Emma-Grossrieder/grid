@@ -13,3 +13,16 @@ video {
   display: block;
 }
 
+:root {
+  --blanc: #FFF;
+  --noir: #000;
+  --noir-hover: #333;
+  --noir-70: rgba(0, 0, 0, 0.7);
+  --gris-fond: #ECEEF1;
+  --ombre: rgba(0, 0, 0, 0.15);
+}
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  background-color: var(--gris-fond);
+}
